@@ -1,0 +1,3 @@
+[submodule "screen"]
+	path = screen
+	url = https://github.com/evertonen/screen.git
