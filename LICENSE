@@ -1,0 +1,33 @@
+Licensing information
+=====================
+This repository builds and packages a modified version of GNU Screen.
+
+GNU Screen, including the source in the `screen` submodule and the
+modifications distributed in the generated package, is licensed under the GNU
+General Public License, version 3 or later (GPL-3.0-or-later). The complete
+license text is available at:
+
+    screen/screen-5.0.2/COPYING
+
+The root-level build and packaging files are maintained separately from the
+GNU Screen source. This file is a licensing notice and does not, by itself,
+grant a blanket license for those files. Consult the repository copyright
+holder for the applicable terms for the wrapper files.
+
+The build environment and package dependencies are separate works with their
+own licenses:
+
+* Podman: Apache-2.0
+* GNU Make: GPL-3.0-or-later
+* fpm: MIT
+* Debian and its packages: licenses vary by package; consult each package's
+  copyright and license metadata
+* Runtime libraries declared by the package: licenses vary by library and
+  distribution; consult the corresponding distribution metadata
+
+The licenses listed above apply to the named external tools or dependencies,
+not automatically to the root wrapper files or to one another. When
+redistributing the generated package, preserve GNU Screen's license,
+copyright notices, and corresponding source or source-access information, and
+review the licenses of any dependencies distributed with it.
+

@@ -9,7 +9,9 @@ libtinfo-dev \
 build-essential \
 libpam0g-dev \
 `# make docs dependencies` \
-texlive texinfo
+texlive texinfo \
+ruby ruby-dev dpkg-dev && \
+gem install --no-document fpm
 
 WORKDIR /work
 CMD ["bash"]
