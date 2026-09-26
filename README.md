@@ -6,6 +6,8 @@ container that bears the build dependencies.
 A deb packege is the final output.
 It should run on Debian based distributions like Ubuntu as well.
 
+TODO: add support to other kinds of packages like rpm, apk, etc.
+
 `make build` does everything.
 
 `make clean` undoes everything.
