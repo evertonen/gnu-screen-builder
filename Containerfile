@@ -4,6 +4,7 @@ RUN DEBIAN_FRONTEND=noninteractive \
 apt-get update && \
 apt-get install -y --no-install-recommends \
 build-essential \
+automake \
 autoconf \
 libncurses-dev \
 libtinfo-dev \
