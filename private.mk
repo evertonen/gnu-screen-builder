@@ -5,7 +5,10 @@ VERSION := 5.0.2-evertonen1
 .PHONY: nothing
 nothing:
 
-$(DIR_SRC)/Makefile:
+$(DIR_SRC)/configure:
+	cd $(DIR_SRC) && autoreconf --install
+
+$(DIR_SRC)/Makefile: $(DIR_SRC)/configure
 	cd $(DIR_SRC) && ./configure --prefix=/
 
 .PHONY: build
@@ -18,7 +21,7 @@ build: $(DIR_SRC)/Makefile
 	chmod 755 $(DIR_STAGE_ROOT)/bin/screen
 	mkdir -p $(DIR_STAGE_ROOT)/usr/share/doc/screen
 	cp $(DIR_SRC)/COPYING $(DIR_STAGE_ROOT)/usr/share/doc/screen/copyright
-	fpm -s dir -t deb -C $(DIR_STAGE_ROOT) -n screen -v $(VERSION) \
+	fpm -s dir -t deb -f -C $(DIR_STAGE_ROOT) -n screen -v $(VERSION) \
 		--description "GNU screen with experimental modifications" \
 		--maintainer evertonen \
 		--url "https://github.com/evertonen/screen-builder" \
