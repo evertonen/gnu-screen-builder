@@ -19,8 +19,8 @@ build: $(DIR_SRC)/Makefile
 	mkdir -p $(DIR_STAGE_ROOT)
 	$(MAKE) -C $(DIR_SRC) install DESTDIR=$(DIR_STAGE_ROOT)
 	chmod 755 $(DIR_STAGE_ROOT)/bin/screen
-	mkdir -p $(DIR_STAGE_ROOT)/usr/share/doc/screen
-	cp $(DIR_SRC)/COPYING $(DIR_STAGE_ROOT)/usr/share/doc/screen/copyright
+	mkdir -p $(DIR_STAGE_ROOT)/share/doc/screen
+	cp $(DIR_SRC)/COPYING $(DIR_STAGE_ROOT)/share/doc/screen/copyright
 	fpm -s dir -t deb -f -C $(DIR_STAGE_ROOT) -n screen -v $(VERSION) \
 		--description "GNU screen with experimental modifications" \
 		--maintainer evertonen \
