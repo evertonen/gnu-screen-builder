@@ -13,7 +13,9 @@ TODO: add support to other kinds of packages like rpm, apk, etc.
 `make clean` undoes everything.
 
 TODO: strip the binary and create a parallel `dbgsym` package?
-Keeping the symbols given this is an experimental thing is useful to start debugging right away if needed.
+Keeping the symbols for now given the modifications are experimental,
+they are useful to start debugging right away if needed.
+
 
 Licensing
 =========

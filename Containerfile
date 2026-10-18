@@ -12,6 +12,7 @@ build-essential \
 libpam0g-dev \
 `# make docs dependencies` \
 texlive texinfo \
+`# fpm dependencies` \
 ruby ruby-dev dpkg-dev && \
 gem install --no-document fpm
 
