@@ -1,6 +1,6 @@
 DIR_SRC := screen/screen-5.0.2
 DIR_STAGE_ROOT := $(CURDIR)/stage-root
-VERSION := 5.0.2-evertonen1
+VERSION := 5.0.2+evertonen1-1
 
 .PHONY: nothing
 nothing:
