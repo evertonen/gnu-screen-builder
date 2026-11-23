@@ -1,18 +1,16 @@
-Build <https://github.com/evertonen/screen> using a Debian Trixie based
-container that bears the build dependencies.
+Build <https://github.com/evertonen/gnu-screen> using a Debian Trixie based
+container that bears the build dependencies for multiple architectures.
 
-`make` and `podman` should be all one needs outside the container.
-
-A deb packege is the final output.
-It should run on Debian based distributions like Ubuntu as well.
+Debian installation packages are the final output.
+They should work on Debian based distributions like Ubuntu as well.
 
 TODO: add support to other kinds of packages like rpm, apk, etc.
 
-`make build` does everything.
+`make` and `podman` should be all one needs outside the container.
 
-`make clean` undoes everything.
+Start with `make` or `make help` to see the help message.
 
-TODO: strip the binary and create a parallel `dbgsym` package?
+TODO: strip the binary and create a parallel `dbgsym` packages?
 Keeping the symbols for now given the modifications are experimental,
 they are useful to start debugging right away if needed.
 
