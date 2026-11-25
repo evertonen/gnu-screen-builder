@@ -1,10 +1,18 @@
 # targets to run inside the container
 
-DIR_SRC := screen/screen-5.0.2
+UPSTREAM_VER := 5.0.2
+THIS_RELEASE_REV := 1
+THIS_PKG_REV := 1
+VERSION := $(UPSTREAM_VER)+evertonen$(THIS_RELEASE_REV)-$(THIS_PKG_REV)
+
+DIR_SRC := screen/current
 DIR_STAGE_ROOT := $(CURDIR)/stage-root
-VERSION := 5.0.2+evertonen1-1
 CC := gcc
 ARCH := $(shell dpkg --print-architecture)
+
+ifneq "$(shell readlink $(DIR_SRC))" "screen-$(UPSTREAM_VER)"
+$(error $(DIR_SRC) is not pointing to 'screen-$(UPSTREAM_VER)' as expected. The revision numbers may need to be revised as well)
+endif
 
 .PHONY: nothing
 nothing:

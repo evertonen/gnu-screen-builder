@@ -7,12 +7,12 @@ modifications distributed in the generated package, is licensed under the GNU
 General Public License, version 3 or later (GPL-3.0-or-later). The complete
 license text is available at:
 
-    screen/screen-5.0.2/COPYING
+    screen/current/COPYING
 
-The root-level build and packaging files are maintained separately from the
-GNU Screen source. This file is a licensing notice and does not, by itself,
-grant a blanket license for those files. Consult the repository copyright
-holder for the applicable terms for the wrapper files.
+The build and packaging files in this repository are licensed under the same
+terms as GNU Screen: the GNU General Public License, version 3 or (at your
+option) any later version (GPL-3.0-or-later). See screen/current/COPYING or
+<https://www.gnu.org/licenses/gpl-3.0.html>.
 
 The build environment and package dependencies are separate works with their
 own licenses:
@@ -25,9 +25,9 @@ own licenses:
 * Runtime libraries declared by the package: licenses vary by library and
   distribution; consult the corresponding distribution metadata
 
-The licenses listed above apply to the named external tools or dependencies,
-not automatically to the root wrapper files or to one another. When
-redistributing the generated package, preserve GNU Screen's license,
-copyright notices, and corresponding source or source-access information, and
-review the licenses of any dependencies distributed with it.
+The licenses listed above apply only to the named external tools or
+dependencies. When redistributing the generated package, preserve GNU
+Screen's license, copyright notices, and corresponding source or
+source-access information, and review the licenses of any dependencies
+distributed with it.
 
