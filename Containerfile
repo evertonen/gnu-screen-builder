@@ -9,7 +9,6 @@ for arch in $FOREIGN_ARCHS; do dpkg --add-architecture $arch; done && \
 DEBIAN_FRONTEND=noninteractive apt-get update && \
 DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
 build-essential \
-crossbuild-essential-arm64 \
 automake \
 autoconf \
 libncurses-dev \
