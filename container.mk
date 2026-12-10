@@ -1,7 +1,7 @@
 # targets to run inside the container
 
 UPSTREAM_VER := 5.0.3
-THIS_RELEASE_REV := 1
+THIS_RELEASE_REV := 2
 THIS_PKG_REV := 1
 VERSION := $(UPSTREAM_VER)+evertonen$(THIS_RELEASE_REV)-$(THIS_PKG_REV)
 
